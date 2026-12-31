@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../assets/banner.jpg" alt="DevBenchAI Banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/DevBenchAI/.github/main/assets/banner.jpg" alt="DevBenchAI Banner" width="100%" />
 </p>
 
 # DevBenchAI
